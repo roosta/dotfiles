@@ -717,6 +717,12 @@ packages:
     - name: vim-spell-nb
       description: Language files for Vim spell checking (nb)
       aur: false
+    - name: dictd
+      description: Online dictionary client and server
+      aur: false
+    - name: words
+      description: A collection of International 'words' files for /usr/share/dict
+      aur: false
 
   # Laptop spesific
   laptop:
