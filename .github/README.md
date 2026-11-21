@@ -156,7 +156,7 @@ Per-host Quickshell configuration is kept in
 and Hyprland config also requires host configuration for the monitor setup
 located at [.config/hypr/monitors](../.config/hypr/monitors).
 
-## Disclamer
+## Disclaimer
 
 These dotfiles are provided **as-is** with no warranty or guarantee of
 functionality. They are tailored specifically for my personal setup and
