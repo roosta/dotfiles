@@ -101,6 +101,8 @@ alias ftls="find . -type f | awk -F. '!a[$NF]++{print $NF}'"
 
 alias calc="qalc"
 
+alias define="dictd"
+
 # }}}
 # Custom: {{{
 # ------------------------------------------------------------------------------
