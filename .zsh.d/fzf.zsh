@@ -136,5 +136,13 @@ falias() {
   fi
 }
 
+## Search package `words` using fzf, show definition in preview
+fword() {
+  local word
+  fzf --query "$1" \
+    --preview-window 'right:60%:wrap' \
+    --preview 'dict -h dict.org -d gcide {}' < /usr/share/dict/words
+}
+
 #}}}
 #  vim: set ts=2 sw=2 tw=0 fdm=marker et :
