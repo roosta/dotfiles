@@ -158,6 +158,15 @@ hl.window_rule({
 -- })
 
 hl.window_rule({
+  name  = "steam-friends",
+  match = {
+    class = "steam",
+    title = "Friends List"
+  },
+  float = true
+})
+
+hl.window_rule({
   name  = "open-webui-client",
   match = {
     class = "Pake-open-webui",
