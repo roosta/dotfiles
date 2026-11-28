@@ -1,6 +1,7 @@
 export HYPRCURSOR_SIZE=48
 export HYPRCURSOR_THEME=Breeze
-export AQ_DRM_DEVICES="/dev/dri/card1:/dev/dri/card0"
 export GDK_SCALE=2
+# export AQ_DRM_DEVICES="/dev/dri/card1:/dev/dri/card0"
+# export AQ_DRM_DEVICES="/dev/dri/by-path/pci-0000:03:00.0-card"
 
 # vim: set ft=bash ts=2 sw=2 tw=0 fdm=marker et :

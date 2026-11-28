@@ -40,7 +40,7 @@ hl.monitor({
   position = "0x-1080",
   scale = "1",
   vrr = 0,
-  disabled = false
+  disabled = true
 })
 
 hl.monitor({
