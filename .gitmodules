@@ -7,14 +7,12 @@
 [submodule ".config/srcery/srcery-gui"]
   path = .config/srcery/srcery-gui
   url = https://github.com/srcery-colors/srcery-gui.git
-  branch = next
 [submodule ".config/srcery/srcery-textmate"]
   path = .config/srcery/srcery-textmate
   url = https://github.com/srcery-colors/srcery-textmate.git
 [submodule ".config/srcery/srcery-vivid"]
   path = .config/srcery/srcery-vivid
   url = https://github.com/srcery-colors/srcery-vivid.git
-  branch = next
 [submodule ".config/srcery/srcery-wallpaper"]
   path = .config/srcery/srcery-wallpaper
   url = https://github.com/srcery-colors/srcery-wallpaper.git
